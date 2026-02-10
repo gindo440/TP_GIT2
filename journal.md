@@ -1,9 +1,9 @@
 # 10/02/2026
 ```mermaid
 flowchart TD
-    A[Christmas] -->|Get money| B(Go shopping)
-    B --> C{Let me think}
-    C -->|One| D[Laptop]
-    C -->|Two| E[iPhone]
-    C -->|Three| F[fa:fa-car Car]
+A[Annoncer son arrivée] -->B( )
+B[dire que l'on veut commander ]--> D{choisir plat via menu}
+D --> E[Menu enfant] -->H[Enregistrement de commande]
+D --> F[Menu Normal] -->H
+D --> G[Menu MORPHAL] -->H
 ```
